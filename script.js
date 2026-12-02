@@ -19,6 +19,8 @@ const categoriadd = document.querySelector('#categoriasadicionar')
 const listatransacoes = document.querySelector('#listatransacoes')
 const listadespesas = document.querySelector('#listadespesas')
 
+const enviarform = document.querySelector('#enviarform')
+
 const valorentradas = []
 const valorsaidas = []
 const todastransacoes = []
@@ -210,3 +212,7 @@ function formatarMoeda(valor){
         maximumFractionDigits: 2
     })
 }
+
+enviarform.addEventListener('click', () =>{
+    console.log("Formulario enviado com sucesso")
+})
